@@ -71,6 +71,12 @@ Add your API key in the `.env` file:
 
 ```env
 OPENAI_API_KEY=your_api_key
+
+```
+Then run the project:
+
+```
+docker compose up --build
 ```
 
 ## Ollama Mode (Offline)
