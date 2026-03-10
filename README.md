@@ -6,39 +6,6 @@ Pipeline flow:
 
 Input → Ingestor → Prioritizer → Summarizer → Formatter → Daily Digest
 
----
-
-# Project Structure
-
-multi-agent-digest
-│
-├── agents
-│ ├── formatter
-│ ├── ingestor
-│ ├── prioritizer
-│ └── summarizer
-│
-├── data
-│   / input
-│     ├── meeting_notes.txt
-│     └── newsletter.txt
-│ 
-│ 
-│ 
-│
-├── output
-│ └── daily_digest.md  # genrates after running agent 
-│
-├── tests
-│ └── test_prioritizer.py
-│
-├── docker-compose.yml
-├── .env
-└── README.md
-
-
-
----
 
 # Agents
 
